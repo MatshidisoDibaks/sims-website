@@ -1,0 +1,70 @@
+/*Matshidiso Dibakoane u25227506*/
+
+form {
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px #b1e488;;
+    width: 100%;
+    max-width: 600px;
+	
+}
+
+fieldset{
+    margin-bottom: 20px;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+	background-color: #FAF9F6;
+	width: 90%
+}
+
+legend{
+    font-size: 1.2em;
+    font-weight: bold;
+    color: #333;
+	background-color: #76d02f;
+    padding: 0 10px;
+    border-radius: 10px;
+}
+
+label{
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #555;
+}
+
+input[type="text"],
+input[type="password"],
+input[type="email"],
+input[type="date"],
+input[type="submit"],
+input[type="reset"],
+select,
+textarea{
+    font-size: 1em;
+    width: 60%;
+    padding: 10px;
+    margin: 10px 10px;
+    border: 1px solid #76d02f;
+    border-radius: 5px;
+}
+
+input[type="submit"],
+input[type="reset"]{
+    width: 30%;
+    color: white;
+    background-color: #76d02f;
+}
+
+input[type="submit"]:hover{
+    box-shadow: 3px 3px 3px #3c3456;
+    transform: translate(-2px, -3px);
+    cursor: pointer;
+}
+
+input[type="reset"]:hover{
+    box-shadow: 3px 3px 3px #3c3456;
+    transform: translate(-2px, -3px);
+    cursor: pointer;
+}

@@ -1,0 +1,38 @@
+/*Matshidiso Dibakoane u25227506*/
+
+@import url('https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&family=Outfit:wght@100..900&display=swap');
+
+/*Body
+.comfortaa-<uniquifier> {
+  font-family: "Comfortaa", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+
+*/
+
+/*
+<weight>: Use a value from 100 to 900
+<uniquifier>: Use a unique and descriptive class name
+
+.outfit-<uniquifier> {
+  font-family: "Outfit", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+*/
+
+body{
+	font-family: "Comfortaa", sans-serif;
+	font-weight: 400;
+	line-height: 1.8;
+	margin: 20px
+}
+
+h1, h2, h3{
+	font-family: "Outfit", sans-serif;
+  letter-spacing: 1px;
+}
+

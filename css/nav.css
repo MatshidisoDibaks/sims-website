@@ -1,0 +1,104 @@
+/*Matshidiso Dibakoane u25227506*/
+
+nav li{
+	display: inline-block;
+	margin: 10px 20px;
+  flex-shrink: 1;
+  flex-grow: 0;
+  box-sizing: border-box;
+}
+
+
+nav li a{
+	color: white;
+	padding: 10px 5px;
+	text-decoration: none;
+  display: block; /*making area clickable*/
+  font-size: 0.9em;
+}
+
+nav{
+	background-color: #76d02f;
+  list-style: none;
+  padding: 0 10px;
+  text-align: center;
+	display: flex;
+	align-items: center;
+  justify-content: space-between;	
+}
+
+nav ul{
+    display: flex;
+    padding: 0; 
+    margin: 0; 
+    align-items: center; 
+    justify-content: center;
+    flex-grow: 1;
+}
+
+nav ul img{
+	height: 100%;
+	margin-right: 20px;
+  flex-shrink: 0; /*image shouldnt change shape/size */
+}
+
+nav li a:hover{
+	color: #8f41be;
+	text-shadow: 0px 0px 2px #8f41be;
+	text-decoration: underline;
+}
+
+li.active a{
+   background-color: #4e891f;
+   border-radius: 3px;
+}
+
+/** Transitions and Animations**/
+nav li a {
+  transition: all 0.3s ease; 
+  display: inline-block; 
+}
+
+nav li a:hover {
+  transform: scale(1.1); 
+  color: #8f41be;
+  text-shadow: 0 0 2px #8f41be;
+}
+
+@keyframes logo {
+  from { transform: scale(1); }
+  to { transform: scale(1.05); }
+}
+
+nav ul img:hover {
+  transform: translateY(-5px) rotate(5deg); 
+  animation: logo 1.5s infinite alternate;
+}
+
+nav ul img {
+  transition: transform 0.3s ease;
+}
+
+/*links*/
+a {
+    color: #8e00ff; /* or #c8f750 */
+    text-decoration: underline;
+}
+
+a:hover {
+    color: #71FF00;
+    text-shadow: 0 0 5px #000;
+    background-color: rgba(0, 0, 0, 0.2);
+}
+
+.div1 a{
+  color: #71FF00;
+}
+
+#menu-toggle{
+  display: none;
+}
+
+#menu-icon{
+  display: none;
+}

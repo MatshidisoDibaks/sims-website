@@ -1,0 +1,30 @@
+/*Matshidiso Dibakoane u25227506*/
+
+footer {
+    background-color: #4d5f39;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+
+    display: flex;
+    width: 100%;
+    justify-content: center; 
+    align-items: center; 
+    left: 0;
+    box-sizing: border-box;
+}
+
+footer a {
+    color: #007bff; /* Example link color */
+    text-decoration: none;
+}
+
+.wrapper{
+    min-height:100%;
+    display: flex;
+    flex-direction: column;
+}
+article{
+    flex: 1;
+}
